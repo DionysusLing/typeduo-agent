@@ -1,9 +1,20 @@
 """Run the installed stdio server. Only new generated drafts, no clipboard."""
-import json,secrets,subprocess,time,uuid
+import json,secrets,subprocess,sys,time,uuid
 from pathlib import Path
 assert __debug__
 root=Path.home()/"Library/Application Support/TypeDuoAgentBeta"
 exe=Path.home()/"Applications/TypeDuo Agent Beta.app/Contents/MacOS/TypeDuoBeta"
+if __name__=='__main__' and sys.argv[1:]:
+    if sys.argv[1:] not in (['--connect-lab'],['--connect-release']):
+        raise SystemExit('Usage: bench.py [--connect-lab | --connect-release]')
+    lab=sys.argv[1]=='--connect-lab'
+    root=Path.home()/"Library/Application Support"/("TypeDuoConnectLab" if lab else "TypeDuoConnect")
+    app=Path.home()/"Applications"/("TypeDuo Connect Lab.app" if lab else "TypeDuo Connect.app")
+    if not lab:
+        subprocess.run(['codesign','--verify','--deep','--strict','--all-architectures',
+                        '-R=anchor apple generic and identifier "app.typeduo.connect" and certificate leaf[field.1.2.840.113635.100.6.1.13] exists',app],check=True)
+        subprocess.run(['spctl','--assess','--type','execute',app],check=True)
+    exe=app/"Contents/MacOS/TypeDuoConnect"
 def uid():return str(uuid.uuid4()).upper()
 class Client:
     def __init__(self):

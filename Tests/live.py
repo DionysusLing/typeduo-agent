@@ -1,4 +1,13 @@
 """macOS GUI integration checks. Run in a dedicated, idle test session only."""
+import subprocess,sys,bench
+from pathlib import Path
+if __name__ == '__main__' and sys.argv[1:2] == ['--connect-release']:
+    sys.argv.pop(1)
+    app = Path.home()/'Applications/TypeDuo Connect.app'
+    subprocess.run(['codesign','--verify','--all-architectures','--deep','--strict',
+        '-R=anchor apple generic and identifier "app.typeduo.connect" and certificate leaf[field.1.2.840.113635.100.6.1.13] exists',app],check=True)
+    bench.root=Path.home()/'Library/Application Support/TypeDuoConnect'
+    bench.exe=app/'Contents/MacOS/TypeDuoConnect'
 from bench import *
 import hashlib,os,sys
 assert __debug__

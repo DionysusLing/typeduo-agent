@@ -100,7 +100,7 @@ final class Receiver:NSObject,NSWindowDelegate {
         listener=l
         panel.isReleasedWhenClosed=false
         panel.delegate=self
-        panel.title="TypeDuo Agent Beta · 临时接收"
+        panel.title=(Bundle.main.object(forInfoDictionaryKey:"CFBundleName") as? String ?? "TypeDuo Agent")+" · 临时接收"
         panel.level = .floating
         panel.hidesOnDeactivate=false
         label.frame=NSRect(x:16,y:57,width:415,height:48)

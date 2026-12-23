@@ -19,7 +19,7 @@ enum MCP {
             add("action","compose for an empty web field. replace replaces one anchor. Other operations are for plain text documents.",["empty","end","before","after","replace","compose"])
             add("text","Exact non-sensitive text, retain line breaks.")
             add("scope","Default front. Use background only on explicit request.",["front","background"])
-            add("name","Bare .txt filename in the dedicated Beta Documents folder, TextEdit only. Required for paired empty.")
+            add("name","Bare .txt filename in the dedicated Documents folder, TextEdit only. Required for paired empty.")
             add("path","Absolute path of an already open local document. Cannot combine with name.")
             add("anchor","Unique exact text for before, after or replace.")
             add("url","Exact trusted open HTTPS URL without query or credentials. HTTP loopback for tests only.")
@@ -38,10 +38,10 @@ enum MCP {
     }
     static let practiceTool:Object=[
         "name":sample,
-        "description":"Create a new private RTF sample in the TypeDuo Practice folder only. Use for explicit Practice requests. Provide exact name, text and optional bold or italic substring. Never use for external apps.",
+        "description":"Create and verify one new private Practice RTF on this Mac. 私人练习稿・練習用書類. Only when explicitly asked. Example: Lake.rtf, text 'Forest Rain', bold 'Forest', italic 'Rain'. Include .rtf and every requested style. No overwrite. No external editing. Stop on refusal. Read the receipt on uncertainty.",
         "inputSchema":["type":"object","required":["name","text"],"additionalProperties":false,
                        "properties":[
-                         "name":["type":"string","description":"New ASCII filename including .rtf"],
+                         "name":["type":"string","pattern":#"^[A-Za-z0-9][A-Za-z0-9_-]{0,63}\.rtf$"#,"description":"New ASCII filename including .rtf"],
                          "text":["type":"string","description":"Exact content"],
                          "bold":["type":"string","description":"Unique literal to bold"],
                          "italic":["type":"string","description":"Unique literal to italicize"],
@@ -77,7 +77,7 @@ enum MCP {
             case "initialize":
                 let version=param["protocolVersion"] as? String ?? ""
                 reply["result"]=["protocolVersion":versions.contains(version) ? version:versions[0],
-                    "serverInfo":["name":"typeduo","version":"1.0.0-beta"],
+                    "serverInfo":["name":"typeduo","version":Bundle.main.object(forInfoDictionaryKey:"AgentVersion") as? String ?? "1.0.0-beta"],
                     "capabilities":["tools":["listChanged":false]]] as Object
                 ready=true
             case "ping":reply["result"]=Object()

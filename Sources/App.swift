@@ -35,6 +35,9 @@ func sha(_ s:String)->String { Write.sha(s) }
             }
             let app=NSApplication.shared
             app.setActivationPolicy(.accessory)
+#if CONNECT
+            if args.isEmpty { Welcome.show(); return }
+#endif
             switch args.first {
             case "--status":output(status())
             case "--request":

@@ -11,7 +11,13 @@ enum AgentLink {
         return bytes[0]==10 || (bytes[0]==172 && (16...31).contains(bytes[1])) || (bytes[0]==192 && bytes[1]==168)
     }
     static let pin = root.appendingPathComponent("peer.json")
+#if CONNECT
+    static let port:NWEndpoint.Port = Connect.lab ? 54784 : 54783
+    static let protocolName = Connect.lab ? "typeduo-lab/1" : "typeduo-connect/1"
+#else
     static let port:NWEndpoint.Port = 54782
+    static let protocolName = "typeduo-beta/1"
+#endif
     static func identity() throws -> RelayIdentity {
         try RelayIdentity(directory:root.appendingPathComponent("identity"))
     }
@@ -65,7 +71,7 @@ final class Wire {
         return true
     }
     func send(_ obj:Packet) throws {
-        var p=obj; p["protocol"]="typeduo-beta/1"
+        var p=obj; p["protocol"]=AgentLink.protocolName
         let data=try JSONEncoder().encode(p)
         guard data.count <= 410000,authorized else {throw LinkError.invalid}
         var count=UInt32(data.count).bigEndian
@@ -86,7 +92,7 @@ final class Wire {
         let n=try read(4,timeout).reduce(0){$0*256+Int($1)}
         guard (1...410000).contains(n) else {throw LinkError.invalid}
         var obj=try JSONDecoder().decode(Packet.self,from:read(n,5))
-        guard obj.removeValue(forKey:"protocol") == "typeduo-beta/1",authorized else {throw LinkError.pin}
+        guard obj.removeValue(forKey:"protocol") == AgentLink.protocolName,authorized else {throw LinkError.pin}
         return obj
     }
 }

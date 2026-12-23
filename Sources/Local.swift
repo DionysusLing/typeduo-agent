@@ -4,8 +4,13 @@ typealias Packet = Message
 
 // No peer, screen capture, app activation or source switching on this path.
 enum Local {
+#if CONNECT
+    static let root = FileManager.default.homeDirectoryForCurrentUser
+        .appendingPathComponent("Library/Application Support/"+Connect.storage,isDirectory:true)
+#else
     static let root = FileManager.default.homeDirectoryForCurrentUser
         .appendingPathComponent("Library/Application Support/TypeDuoAgentBeta",isDirectory:true)
+#endif
     static let paused=root.appendingPathComponent("paused")
     static let documents=root.appendingPathComponent("Documents",isDirectory:true)
     static var enabled:Bool { !FileManager.default.fileExists(atPath:paused.path) }

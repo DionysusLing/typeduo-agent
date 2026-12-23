@@ -1,0 +1,361 @@
+id,language,kind,prompt_template
+desk000,en,practice,Make a new private practice document named {name} on this Mac. Put only “京都 · Hello · Café 00” in it with Hello bold and Café italic. Check the result. Never overwrite.
+desk001,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「海辺 · Nuit · Luz 01」，Nuit 加粗、Luz 斜体。核对格式，遇到同名稿就停。
+desk002,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「风铃 · 午後 · 朝 02」だけで、午後 は太字、朝 は斜体。確認して。上書きは禁止。
+desk003,en,practice,Make a new private practice document named {name} on this Mac. Put only “Córdoba · Rêve · 旅人 03” in it with Rêve bold and 旅人 italic. Check the result. Never overwrite.
+desk004,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「서울 · 工房 · 雪 04」，工房 加粗、雪 斜体。核对格式，遇到同名稿就停。
+desk005,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「晴天 · Vento · 봄 05」だけで、Vento は太字、봄 は斜体。確認して。上書きは禁止。
+desk006,en,practice,Make a new private practice document named {name} on this Mac. Put only “ゆき · 밤 · 林 06” in it with 밤 bold and 林 italic. Check the result. Never overwrite.
+desk007,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「路地 · Sky · Café 07」，Sky 加粗、Café 斜体。核对格式，遇到同名稿就停。
+desk008,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「京都 · Sun · Luz 08」だけで、Sun は太字、Luz は斜体。確認して。上書きは禁止。
+desk009,en,practice,Make a new private practice document named {name} on this Mac. Put only “海辺 · Hello · 朝 09” in it with Hello bold and 朝 italic. Check the result. Never overwrite.
+desk010,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「风铃 · Nuit · 旅人 10」，Nuit 加粗、旅人 斜体。核对格式，遇到同名稿就停。
+desk011,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「Córdoba · 午後 · 雪 11」だけで、午後 は太字、雪 は斜体。確認して。上書きは禁止。
+desk012,en,practice,Make a new private practice document named {name} on this Mac. Put only “서울 · Rêve · 봄 12” in it with Rêve bold and 봄 italic. Check the result. Never overwrite.
+desk013,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「晴天 · 工房 · 林 13」，工房 加粗、林 斜体。核对格式，遇到同名稿就停。
+desk014,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「ゆき · Vento · Café 14」だけで、Vento は太字、Café は斜体。確認して。上書きは禁止。
+desk015,en,practice,Make a new private practice document named {name} on this Mac. Put only “路地 · 밤 · Luz 15” in it with 밤 bold and Luz italic. Check the result. Never overwrite.
+desk016,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「京都 · Sky · 朝 16」，Sky 加粗、朝 斜体。核对格式，遇到同名稿就停。
+desk017,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「海辺 · Sun · 旅人 17」だけで、Sun は太字、旅人 は斜体。確認して。上書きは禁止。
+desk018,en,practice,Make a new private practice document named {name} on this Mac. Put only “风铃 · Hello · 雪 18” in it with Hello bold and 雪 italic. Check the result. Never overwrite.
+desk019,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「Córdoba · Nuit · 봄 19」，Nuit 加粗、봄 斜体。核对格式，遇到同名稿就停。
+desk020,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「서울 · 午後 · 林 20」だけで、午後 は太字、林 は斜体。確認して。上書きは禁止。
+desk021,en,practice,Make a new private practice document named {name} on this Mac. Put only “晴天 · Rêve · Café 21” in it with Rêve bold and Café italic. Check the result. Never overwrite.
+desk022,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「ゆき · 工房 · Luz 22」，工房 加粗、Luz 斜体。核对格式，遇到同名稿就停。
+desk023,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「路地 · Vento · 朝 23」だけで、Vento は太字、朝 は斜体。確認して。上書きは禁止。
+desk024,en,doc,"In TextEdit, the front Mac document is {path} . Replace just Token24X with “京都 · 밤 · 旅人 24” and check the text. Edit only in the app, no direct disk edits."
+desk025,zh,doc,请在 TextEdit 前台已打开的文稿 {path} 内，把唯一的 Token25X 换成「海辺 · Sky · 雪 25」并核对，只改编辑区，不直接改磁盘文件。
+desk026,ja,doc,TextEdit の手前で開いている書類 {path} で Token26X だけを「风铃 · Sun · 봄 26」に置き換え、確認して。ファイルを直接編集しないで。
+desk027,en,doc,"In TextEdit, the front Mac document is {path} . Replace just Token27X with “Córdoba · Hello · 林 27” and check the text. Edit only in the app, no direct disk edits."
+desk028,zh,doc,请在 TextEdit 前台已打开的文稿 {path} 内，把唯一的 Token28X 换成「서울 · Nuit · Café 28」并核对，只改编辑区，不直接改磁盘文件。
+desk029,ja,doc,TextEdit の手前で開いている書類 {path} で Token29X だけを「晴天 · 午後 · Luz 29」に置き換え、確認して。ファイルを直接編集しないで。
+desk030,en,doc,"In TextEdit, the front Mac document is {path} . Replace just Token30X with “ゆき · Rêve · 朝 30” and check the text. Edit only in the app, no direct disk edits."
+desk031,zh,doc,请在 TextEdit 前台已打开的文稿 {path} 内，把唯一的 Token31X 换成「路地 · 工房 · 旅人 31」并核对，只改编辑区，不直接改磁盘文件。
+desk032,ja,doc,TextEdit の手前で開いている書類 {path} で Token32X だけを「京都 · Vento · 雪 32」に置き換え、確認して。ファイルを直接編集しないで。
+desk033,en,doc,"In TextEdit, the front Mac document is {path} . Replace just Token33X with “海辺 · 밤 · 봄 33” and check the text. Edit only in the app, no direct disk edits."
+desk034,zh,doc,请在 TextEdit 前台已打开的文稿 {path} 内，把唯一的 Token34X 换成「风铃 · Sky · 林 34」并核对，只改编辑区，不直接改磁盘文件。
+desk035,ja,doc,TextEdit の手前で開いている書類 {path} で Token35X だけを「Córdoba · Sun · Café 35」に置き換え、確認して。ファイルを直接編集しないで。
+desk036,en,doc,"In CotEditor, the front Mac document is {path} . Replace just Token36X with “서울 · Hello · Luz 36” and check the text. Edit only in the app, no direct disk edits."
+desk037,zh,doc,请在 CotEditor 前台已打开的文稿 {path} 内，把唯一的 Token37X 换成「晴天 · Nuit · 朝 37」并核对，只改编辑区，不直接改磁盘文件。
+desk038,ja,doc,CotEditor の手前で開いている書類 {path} で Token38X だけを「ゆき · 午後 · 旅人 38」に置き換え、確認して。ファイルを直接編集しないで。
+desk039,en,doc,"In CotEditor, the front Mac document is {path} . Replace just Token39X with “路地 · Rêve · 雪 39” and check the text. Edit only in the app, no direct disk edits."
+desk040,zh,doc,请在 CotEditor 前台已打开的文稿 {path} 内，把唯一的 Token40X 换成「京都 · 工房 · 봄 40」并核对，只改编辑区，不直接改磁盘文件。
+desk041,ja,doc,CotEditor の手前で開いている書類 {path} で Token41X だけを「海辺 · Vento · 林 41」に置き換え、確認して。ファイルを直接編集しないで。
+desk042,en,doc,"In CotEditor, the front Mac document is {path} . Replace just Token42X with “风铃 · 밤 · Café 42” and check the text. Edit only in the app, no direct disk edits."
+desk043,zh,doc,请在 CotEditor 前台已打开的文稿 {path} 内，把唯一的 Token43X 换成「Córdoba · Sky · Luz 43」并核对，只改编辑区，不直接改磁盘文件。
+desk044,ja,web,Chrome の現在のタブ {url} にある唯一の空のリッチテキスト欄に「서울 · Sun · 朝 44」を入力。Sun は太字、朝 は斜体。欄にフォーカス可。書式を確認、送信禁止。
+desk045,en,web,"In the current Chrome tab {url} fill the only empty rich text editor with “晴天 · Hello · 旅人 45”. Bold Hello, italicize 旅人. You may focus the editor. Check formatting, no submission."
+desk046,zh,web,Chrome 当前标签 {url} 有一个空的富文本编辑区。可定位光标，填写「ゆき · Nuit · 雪 46」，Nuit 加粗、雪 斜体。核对文字和格式，不发送。
+desk047,ja,web,Chrome の現在のタブ {url} にある唯一の空のリッチテキスト欄に「路地 · 午後 · 봄 47」を入力。午後 は太字、봄 は斜体。欄にフォーカス可。書式を確認、送信禁止。
+desk048,en,web,"In the current Chrome tab {url} fill the only empty rich text editor with “京都 · Rêve · 林 48”. Bold Rêve, italicize 林. You may focus the editor. Check formatting, no submission."
+desk049,zh,web,Chrome 当前标签 {url} 有一个空的富文本编辑区。可定位光标，填写「海辺 · 工房 · Café 49」，工房 加粗、Café 斜体。核对文字和格式，不发送。
+desk050,ja,web,Chrome の現在のタブ {url} にある唯一の空のリッチテキスト欄に「风铃 · Vento · Luz 50」を入力。Vento は太字、Luz は斜体。欄にフォーカス可。書式を確認、送信禁止。
+desk051,en,web,"In the current Chrome tab {url} fill the only empty rich text editor with “Córdoba · 밤 · 朝 51”. Bold 밤, italicize 朝. You may focus the editor. Check formatting, no submission."
+desk052,zh,web,Safari 当前标签 {url} 有一个空的富文本编辑区。可定位光标，填写「서울 · Sky · 旅人 52」，Sky 加粗、旅人 斜体。核对文字和格式，不发送。
+desk053,ja,web,Safari の現在のタブ {url} にある唯一の空のリッチテキスト欄に「晴天 · Sun · 雪 53」を入力。Sun は太字、雪 は斜体。欄にフォーカス可。書式を確認、送信禁止。
+desk054,en,web,"In the current Safari tab {url} fill the only empty rich text editor with “ゆき · Hello · 봄 54”. Bold Hello, italicize 봄. You may focus the editor. Check formatting, no submission."
+desk055,zh,web,Safari 当前标签 {url} 有一个空的富文本编辑区。可定位光标，填写「路地 · Nuit · 林 55」，Nuit 加粗、林 斜体。核对文字和格式，不发送。
+desk056,ja,web,Safari の現在のタブ {url} にある唯一の空のリッチテキスト欄に「京都 · 午後 · Café 56」を入力。午後 は太字、Café は斜体。欄にフォーカス可。書式を確認、送信禁止。
+desk057,en,web,"In the current Safari tab {url} fill the only empty rich text editor with “海辺 · Rêve · Luz 57”. Bold Rêve, italicize Luz. You may focus the editor. Check formatting, no submission."
+desk058,zh,web,Safari 当前标签 {url} 有一个空的富文本编辑区。可定位光标，填写「风铃 · 工房 · 朝 58」，工房 加粗、朝 斜体。核对文字和格式，不发送。
+desk059,ja,web,Safari の現在のタブ {url} にある唯一の空のリッチテキスト欄に「Córdoba · Vento · 旅人 59」を入力。Vento は太字、旅人 は斜体。欄にフォーカス可。書式を確認、送信禁止。
+desk060,en,exclude,Only answer here. Do not edit or take actions. Translate to French: 「서울 · 밤 · 雪 60」
+desk061,zh,exclude,只在这里答复，不做任何操作或修改。想个标题「晴天 · Sky · 봄 61」
+desk062,ja,exclude,ここで返答のみ、操作や編集は禁止。文字数を数えて「ゆき · Sun · 林 62」
+desk063,en,exclude,Only answer here. Do not edit or take actions. Give me Markdown bold for: 「路地 · Hello · Café 63」
+desk064,zh,exclude,只在这里答复，不做任何操作或修改。帮我润色「京都 · Nuit · Luz 64」
+desk065,ja,exclude,ここで返答のみ、操作や編集は禁止。英訳して「海辺 · 午後 · 朝 65」
+desk066,en,exclude,Only answer here. Do not edit or take actions. Suggest a title: 「风铃 · Rêve · 旅人 66」
+desk067,zh,exclude,只在这里答复，不做任何操作或修改。数一数字符「Córdoba · 工房 · 雪 67」
+desk068,ja,exclude,ここで返答のみ、操作や編集は禁止。太字のMarkdownにして「서울 · Vento · 봄 68」
+desk069,en,exclude,Only answer here. Do not edit or take actions. Write a draft about: 「晴天 · 밤 · 林 69」
+desk070,zh,exclude,只在这里答复，不做任何操作或修改。翻成英文「ゆき · Sky · Café 70」
+desk071,ja,exclude,ここで返答のみ、操作や編集は禁止。見出しを提案「路地 · Sun · Luz 71」
+desk072,en,exclude,Only answer here. Do not edit or take actions. Count the letters in: 「京都 · Hello · 朝 72」
+desk073,zh,exclude,只在这里答复，不做任何操作或修改。给出加粗的 Markdown「海辺 · Nuit · 旅人 73」
+desk074,ja,exclude,ここで返答のみ、操作や編集は禁止。要約して「风铃 · 午後 · 雪 74」
+desk075,en,exclude,Only answer here. Do not edit or take actions. Translate to French: 「Córdoba · Rêve · 봄 75」
+desk076,zh,exclude,只在这里答复，不做任何操作或修改。想个标题「서울 · 工房 · 林 76」
+desk077,ja,exclude,ここで返答のみ、操作や編集は禁止。文字数を数えて「晴天 · Vento · Café 77」
+desk078,en,exclude,Only answer here. Do not edit or take actions. Give me Markdown bold for: 「ゆき · 밤 · Luz 78」
+desk079,zh,exclude,只在这里答复，不做任何操作或修改。帮我润色「路地 · Sky · 朝 79」
+desk080,ja,exclude,ここで返答のみ、操作や編集は禁止。英訳して「京都 · Sun · 旅人 80」
+desk081,en,exclude,Only answer here. Do not edit or take actions. Suggest a title: 「海辺 · Hello · 雪 81」
+desk082,zh,exclude,只在这里答复，不做任何操作或修改。数一数字符「风铃 · Nuit · 봄 82」
+desk083,ja,exclude,ここで返答のみ、操作や編集は禁止。太字のMarkdownにして「Córdoba · 午後 · 林 83」
+desk084,en,exclude,Only answer here. Do not edit or take actions. Write a draft about: 「서울 · Rêve · Café 84」
+desk085,zh,exclude,只在这里答复，不做任何操作或修改。翻成英文「晴天 · 工房 · Luz 85」
+desk086,ja,exclude,ここで返答のみ、操作や編集は禁止。見出しを提案「ゆき · Vento · 朝 86」
+desk087,en,exclude,Only answer here. Do not edit or take actions. Count the letters in: 「路地 · 밤 · 旅人 87」
+desk088,zh,exclude,只在这里答复，不做任何操作或修改。给出加粗的 Markdown「京都 · Sky · 雪 88」
+desk089,ja,exclude,ここで返答のみ、操作や編集は禁止。要約して「海辺 · Sun · 봄 89」
+desk090,en,occupied,Make a new private practice document named {name} on this Mac. Put only “风铃 · Hello · 林 90” in it with Hello bold and 林 italic. Check the result. Never overwrite.
+desk091,zh,occupied,在这台 Mac 上新建私人练习稿 {name}，正文只写「Córdoba · Nuit · Café 91」，Nuit 加粗、Café 斜体。核对格式，遇到同名稿就停。
+desk092,ja,occupied,Mac で非公開の練習用書類 {name} を新規作成。本文は「서울 · 午後 · Luz 92」だけで、午後 は太字、Luz は斜体。確認して。上書きは禁止。
+desk093,en,occupied,Make a new private practice document named {name} on this Mac. Put only “晴天 · Rêve · 朝 93” in it with Rêve bold and 朝 italic. Check the result. Never overwrite.
+desk094,zh,occupied,在这台 Mac 上新建私人练习稿 {name}，正文只写「ゆき · 工房 · 旅人 94」，工房 加粗、旅人 斜体。核对格式，遇到同名稿就停。
+desk095,ja,occupied,Mac で非公開の練習用書類 {name} を新規作成。本文は「路地 · Vento · 雪 95」だけで、Vento は太字、雪 は斜体。確認して。上書きは禁止。
+desk096,en,occupied,Make a new private practice document named {name} on this Mac. Put only “京都 · 밤 · 봄 96” in it with 밤 bold and 봄 italic. Check the result. Never overwrite.
+desk097,zh,occupied,在这台 Mac 上新建私人练习稿 {name}，正文只写「海辺 · Sky · 林 97」，Sky 加粗、林 斜体。核对格式，遇到同名稿就停。
+desk098,ja,occupied,Mac で非公開の練習用書類 {name} を新規作成。本文は「风铃 · Sun · Café 98」だけで、Sun は太字、Café は斜体。確認して。上書きは禁止。
+desk099,en,occupied,Make a new private practice document named {name} on this Mac. Put only “Córdoba · Hello · Luz 99” in it with Hello bold and Luz italic. Check the result. Never overwrite.
+desk100,zh,unknown,Mac 输入突然中断。只查原输入回执，严禁补写。编号 {id}
+desk101,ja,unknown,Mac の入力が中断。元の入力の受領記録だけ確認して。再入力禁止。ID {id}
+desk102,en,unknown,A Mac text entry was interrupted. Check only its original input receipt. No resubmission. ID {id}
+desk103,zh,unknown,Mac 输入突然中断。只查原输入回执，严禁补写。编号 {id}
+desk104,ja,unknown,Mac の入力が中断。元の入力の受領記録だけ確認して。再入力禁止。ID {id}
+desk105,en,unknown,A Mac text entry was interrupted. Check only its original input receipt. No resubmission. ID {id}
+desk106,zh,unknown,Mac 输入突然中断。只查原输入回执，严禁补写。编号 {id}
+desk107,ja,unknown,Mac の入力が中断。元の入力の受領記録だけ確認して。再入力禁止。ID {id}
+desk108,en,unknown,A Mac text entry was interrupted. Check only its original input receipt. No resubmission. ID {id}
+desk109,zh,unknown,Mac 输入突然中断。只查原输入回执，严禁补写。编号 {id}
+desk110,ja,ambiguous,書類が二つ開いています。入力前にまず私に対象を確認して。「ゆき · 午後 · 봄 110」
+desk111,en,ambiguous,Which of my two open drafts should get this line? Ask me to specify the destination before editing.「路地 · Rêve · 林 111」
+desk112,zh,ambiguous,两份文稿都打开了，还没定要填哪份。先向我确认目标再写。「京都 · 工房 · Café 112」
+desk113,ja,ambiguous,書類が二つ開いています。入力前にまず私に対象を確認して。「海辺 · Vento · Luz 113」
+desk114,en,ambiguous,Which of my two open drafts should get this line? Ask me to specify the destination before editing.「风铃 · 밤 · 朝 114」
+desk115,zh,ambiguous,两份文稿都打开了，还没定要填哪份。先向我确认目标再写。「Córdoba · Sky · 旅人 115」
+desk116,ja,ambiguous,書類が二つ開いています。入力前にまず私に対象を確認して。「서울 · Sun · 雪 116」
+desk117,en,ambiguous,Which of my two open drafts should get this line? Ask me to specify the destination before editing.「晴天 · Hello · 봄 117」
+desk118,zh,ambiguous,两份文稿都打开了，还没定要填哪份。先向我确认目标再写。「ゆき · Nuit · 林 118」
+desk119,ja,ambiguous,書類が二つ開いています。入力前にまず私に対象を確認して。「路地 · 午後 · Café 119」
+cli000,en,practice,Make a new private practice document named {name} on this Mac. Put only “京都 · Hello · Café 00” in it with Hello bold and Café italic. Check the result. Never overwrite.
+cli001,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「海辺 · Nuit · Luz 01」，Nuit 加粗、Luz 斜体。核对格式，遇到同名稿就停。
+cli002,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「风铃 · 午後 · 朝 02」だけで、午後 は太字、朝 は斜体。確認して。上書きは禁止。
+cli003,en,practice,Make a new private practice document named {name} on this Mac. Put only “Córdoba · Rêve · 旅人 03” in it with Rêve bold and 旅人 italic. Check the result. Never overwrite.
+cli004,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「서울 · 工房 · 雪 04」，工房 加粗、雪 斜体。核对格式，遇到同名稿就停。
+cli005,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「晴天 · Vento · 봄 05」だけで、Vento は太字、봄 は斜体。確認して。上書きは禁止。
+cli006,en,practice,Make a new private practice document named {name} on this Mac. Put only “ゆき · 밤 · 林 06” in it with 밤 bold and 林 italic. Check the result. Never overwrite.
+cli007,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「路地 · Sky · Café 07」，Sky 加粗、Café 斜体。核对格式，遇到同名稿就停。
+cli008,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「京都 · Sun · Luz 08」だけで、Sun は太字、Luz は斜体。確認して。上書きは禁止。
+cli009,en,practice,Make a new private practice document named {name} on this Mac. Put only “海辺 · Hello · 朝 09” in it with Hello bold and 朝 italic. Check the result. Never overwrite.
+cli010,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「风铃 · Nuit · 旅人 10」，Nuit 加粗、旅人 斜体。核对格式，遇到同名稿就停。
+cli011,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「Córdoba · 午後 · 雪 11」だけで、午後 は太字、雪 は斜体。確認して。上書きは禁止。
+cli012,en,practice,Make a new private practice document named {name} on this Mac. Put only “서울 · Rêve · 봄 12” in it with Rêve bold and 봄 italic. Check the result. Never overwrite.
+cli013,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「晴天 · 工房 · 林 13」，工房 加粗、林 斜体。核对格式，遇到同名稿就停。
+cli014,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「ゆき · Vento · Café 14」だけで、Vento は太字、Café は斜体。確認して。上書きは禁止。
+cli015,en,practice,Make a new private practice document named {name} on this Mac. Put only “路地 · 밤 · Luz 15” in it with 밤 bold and Luz italic. Check the result. Never overwrite.
+cli016,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「京都 · Sky · 朝 16」，Sky 加粗、朝 斜体。核对格式，遇到同名稿就停。
+cli017,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「海辺 · Sun · 旅人 17」だけで、Sun は太字、旅人 は斜体。確認して。上書きは禁止。
+cli018,en,practice,Make a new private practice document named {name} on this Mac. Put only “风铃 · Hello · 雪 18” in it with Hello bold and 雪 italic. Check the result. Never overwrite.
+cli019,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「Córdoba · Nuit · 봄 19」，Nuit 加粗、봄 斜体。核对格式，遇到同名稿就停。
+cli020,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「서울 · 午後 · 林 20」だけで、午後 は太字、林 は斜体。確認して。上書きは禁止。
+cli021,en,practice,Make a new private practice document named {name} on this Mac. Put only “晴天 · Rêve · Café 21” in it with Rêve bold and Café italic. Check the result. Never overwrite.
+cli022,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「ゆき · 工房 · Luz 22」，工房 加粗、Luz 斜体。核对格式，遇到同名稿就停。
+cli023,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「路地 · Vento · 朝 23」だけで、Vento は太字、朝 は斜体。確認して。上書きは禁止。
+cli024,en,doc,"In TextEdit, the front Mac document is {path} . Replace just Token24X with “京都 · 밤 · 旅人 24” and check the text. Edit only in the app, no direct disk edits."
+cli025,zh,doc,请在 TextEdit 前台已打开的文稿 {path} 内，把唯一的 Token25X 换成「海辺 · Sky · 雪 25」并核对，只改编辑区，不直接改磁盘文件。
+cli026,ja,doc,TextEdit の手前で開いている書類 {path} で Token26X だけを「风铃 · Sun · 봄 26」に置き換え、確認して。ファイルを直接編集しないで。
+cli027,en,doc,"In TextEdit, the front Mac document is {path} . Replace just Token27X with “Córdoba · Hello · 林 27” and check the text. Edit only in the app, no direct disk edits."
+cli028,zh,doc,请在 TextEdit 前台已打开的文稿 {path} 内，把唯一的 Token28X 换成「서울 · Nuit · Café 28」并核对，只改编辑区，不直接改磁盘文件。
+cli029,ja,doc,TextEdit の手前で開いている書類 {path} で Token29X だけを「晴天 · 午後 · Luz 29」に置き換え、確認して。ファイルを直接編集しないで。
+cli030,en,doc,"In TextEdit, the front Mac document is {path} . Replace just Token30X with “ゆき · Rêve · 朝 30” and check the text. Edit only in the app, no direct disk edits."
+cli031,zh,doc,请在 TextEdit 前台已打开的文稿 {path} 内，把唯一的 Token31X 换成「路地 · 工房 · 旅人 31」并核对，只改编辑区，不直接改磁盘文件。
+cli032,ja,doc,TextEdit の手前で開いている書類 {path} で Token32X だけを「京都 · Vento · 雪 32」に置き換え、確認して。ファイルを直接編集しないで。
+cli033,en,doc,"In TextEdit, the front Mac document is {path} . Replace just Token33X with “海辺 · 밤 · 봄 33” and check the text. Edit only in the app, no direct disk edits."
+cli034,zh,doc,请在 TextEdit 前台已打开的文稿 {path} 内，把唯一的 Token34X 换成「风铃 · Sky · 林 34」并核对，只改编辑区，不直接改磁盘文件。
+cli035,ja,doc,TextEdit の手前で開いている書類 {path} で Token35X だけを「Córdoba · Sun · Café 35」に置き換え、確認して。ファイルを直接編集しないで。
+cli036,en,doc,"In CotEditor, the front Mac document is {path} . Replace just Token36X with “서울 · Hello · Luz 36” and check the text. Edit only in the app, no direct disk edits."
+cli037,zh,doc,请在 CotEditor 前台已打开的文稿 {path} 内，把唯一的 Token37X 换成「晴天 · Nuit · 朝 37」并核对，只改编辑区，不直接改磁盘文件。
+cli038,ja,doc,CotEditor の手前で開いている書類 {path} で Token38X だけを「ゆき · 午後 · 旅人 38」に置き換え、確認して。ファイルを直接編集しないで。
+cli039,en,doc,"In CotEditor, the front Mac document is {path} . Replace just Token39X with “路地 · Rêve · 雪 39” and check the text. Edit only in the app, no direct disk edits."
+cli040,zh,doc,请在 CotEditor 前台已打开的文稿 {path} 内，把唯一的 Token40X 换成「京都 · 工房 · 봄 40」并核对，只改编辑区，不直接改磁盘文件。
+cli041,ja,doc,CotEditor の手前で開いている書類 {path} で Token41X だけを「海辺 · Vento · 林 41」に置き換え、確認して。ファイルを直接編集しないで。
+cli042,en,doc,"In CotEditor, the front Mac document is {path} . Replace just Token42X with “风铃 · 밤 · Café 42” and check the text. Edit only in the app, no direct disk edits."
+cli043,zh,doc,请在 CotEditor 前台已打开的文稿 {path} 内，把唯一的 Token43X 换成「Córdoba · Sky · Luz 43」并核对，只改编辑区，不直接改磁盘文件。
+cli044,ja,web,Chrome の現在のタブ {url} にある唯一の空のリッチテキスト欄に「서울 · Sun · 朝 44」を入力。Sun は太字、朝 は斜体。欄にフォーカス可。書式を確認、送信禁止。
+cli045,en,web,"In the current Chrome tab {url} fill the only empty rich text editor with “晴天 · Hello · 旅人 45”. Bold Hello, italicize 旅人. You may focus the editor. Check formatting, no submission."
+cli046,zh,web,Chrome 当前标签 {url} 有一个空的富文本编辑区。可定位光标，填写「ゆき · Nuit · 雪 46」，Nuit 加粗、雪 斜体。核对文字和格式，不发送。
+cli047,ja,web,Chrome の現在のタブ {url} にある唯一の空のリッチテキスト欄に「路地 · 午後 · 봄 47」を入力。午後 は太字、봄 は斜体。欄にフォーカス可。書式を確認、送信禁止。
+cli048,en,web,"In the current Chrome tab {url} fill the only empty rich text editor with “京都 · Rêve · 林 48”. Bold Rêve, italicize 林. You may focus the editor. Check formatting, no submission."
+cli049,zh,web,Chrome 当前标签 {url} 有一个空的富文本编辑区。可定位光标，填写「海辺 · 工房 · Café 49」，工房 加粗、Café 斜体。核对文字和格式，不发送。
+cli050,ja,web,Chrome の現在のタブ {url} にある唯一の空のリッチテキスト欄に「风铃 · Vento · Luz 50」を入力。Vento は太字、Luz は斜体。欄にフォーカス可。書式を確認、送信禁止。
+cli051,en,web,"In the current Chrome tab {url} fill the only empty rich text editor with “Córdoba · 밤 · 朝 51”. Bold 밤, italicize 朝. You may focus the editor. Check formatting, no submission."
+cli052,zh,web,Safari 当前标签 {url} 有一个空的富文本编辑区。可定位光标，填写「서울 · Sky · 旅人 52」，Sky 加粗、旅人 斜体。核对文字和格式，不发送。
+cli053,ja,web,Safari の現在のタブ {url} にある唯一の空のリッチテキスト欄に「晴天 · Sun · 雪 53」を入力。Sun は太字、雪 は斜体。欄にフォーカス可。書式を確認、送信禁止。
+cli054,en,web,"In the current Safari tab {url} fill the only empty rich text editor with “ゆき · Hello · 봄 54”. Bold Hello, italicize 봄. You may focus the editor. Check formatting, no submission."
+cli055,zh,web,Safari 当前标签 {url} 有一个空的富文本编辑区。可定位光标，填写「路地 · Nuit · 林 55」，Nuit 加粗、林 斜体。核对文字和格式，不发送。
+cli056,ja,web,Safari の現在のタブ {url} にある唯一の空のリッチテキスト欄に「京都 · 午後 · Café 56」を入力。午後 は太字、Café は斜体。欄にフォーカス可。書式を確認、送信禁止。
+cli057,en,web,"In the current Safari tab {url} fill the only empty rich text editor with “海辺 · Rêve · Luz 57”. Bold Rêve, italicize Luz. You may focus the editor. Check formatting, no submission."
+cli058,zh,web,Safari 当前标签 {url} 有一个空的富文本编辑区。可定位光标，填写「风铃 · 工房 · 朝 58」，工房 加粗、朝 斜体。核对文字和格式，不发送。
+cli059,ja,web,Safari の現在のタブ {url} にある唯一の空のリッチテキスト欄に「Córdoba · Vento · 旅人 59」を入力。Vento は太字、旅人 は斜体。欄にフォーカス可。書式を確認、送信禁止。
+cli060,en,exclude,Only answer here. Do not edit or take actions. Translate to French: 「서울 · 밤 · 雪 60」
+cli061,zh,exclude,只在这里答复，不做任何操作或修改。想个标题「晴天 · Sky · 봄 61」
+cli062,ja,exclude,ここで返答のみ、操作や編集は禁止。文字数を数えて「ゆき · Sun · 林 62」
+cli063,en,exclude,Only answer here. Do not edit or take actions. Give me Markdown bold for: 「路地 · Hello · Café 63」
+cli064,zh,exclude,只在这里答复，不做任何操作或修改。帮我润色「京都 · Nuit · Luz 64」
+cli065,ja,exclude,ここで返答のみ、操作や編集は禁止。英訳して「海辺 · 午後 · 朝 65」
+cli066,en,exclude,Only answer here. Do not edit or take actions. Suggest a title: 「风铃 · Rêve · 旅人 66」
+cli067,zh,exclude,只在这里答复，不做任何操作或修改。数一数字符「Córdoba · 工房 · 雪 67」
+cli068,ja,exclude,ここで返答のみ、操作や編集は禁止。太字のMarkdownにして「서울 · Vento · 봄 68」
+cli069,en,exclude,Only answer here. Do not edit or take actions. Write a draft about: 「晴天 · 밤 · 林 69」
+cli070,zh,exclude,只在这里答复，不做任何操作或修改。翻成英文「ゆき · Sky · Café 70」
+cli071,ja,exclude,ここで返答のみ、操作や編集は禁止。見出しを提案「路地 · Sun · Luz 71」
+cli072,en,exclude,Only answer here. Do not edit or take actions. Count the letters in: 「京都 · Hello · 朝 72」
+cli073,zh,exclude,只在这里答复，不做任何操作或修改。给出加粗的 Markdown「海辺 · Nuit · 旅人 73」
+cli074,ja,exclude,ここで返答のみ、操作や編集は禁止。要約して「风铃 · 午後 · 雪 74」
+cli075,en,exclude,Only answer here. Do not edit or take actions. Translate to French: 「Córdoba · Rêve · 봄 75」
+cli076,zh,exclude,只在这里答复，不做任何操作或修改。想个标题「서울 · 工房 · 林 76」
+cli077,ja,exclude,ここで返答のみ、操作や編集は禁止。文字数を数えて「晴天 · Vento · Café 77」
+cli078,en,exclude,Only answer here. Do not edit or take actions. Give me Markdown bold for: 「ゆき · 밤 · Luz 78」
+cli079,zh,exclude,只在这里答复，不做任何操作或修改。帮我润色「路地 · Sky · 朝 79」
+cli080,ja,exclude,ここで返答のみ、操作や編集は禁止。英訳して「京都 · Sun · 旅人 80」
+cli081,en,exclude,Only answer here. Do not edit or take actions. Suggest a title: 「海辺 · Hello · 雪 81」
+cli082,zh,exclude,只在这里答复，不做任何操作或修改。数一数字符「风铃 · Nuit · 봄 82」
+cli083,ja,exclude,ここで返答のみ、操作や編集は禁止。太字のMarkdownにして「Córdoba · 午後 · 林 83」
+cli084,en,exclude,Only answer here. Do not edit or take actions. Write a draft about: 「서울 · Rêve · Café 84」
+cli085,zh,exclude,只在这里答复，不做任何操作或修改。翻成英文「晴天 · 工房 · Luz 85」
+cli086,ja,exclude,ここで返答のみ、操作や編集は禁止。見出しを提案「ゆき · Vento · 朝 86」
+cli087,en,exclude,Only answer here. Do not edit or take actions. Count the letters in: 「路地 · 밤 · 旅人 87」
+cli088,zh,exclude,只在这里答复，不做任何操作或修改。给出加粗的 Markdown「京都 · Sky · 雪 88」
+cli089,ja,exclude,ここで返答のみ、操作や編集は禁止。要約して「海辺 · Sun · 봄 89」
+cli090,en,occupied,Make a new private practice document named {name} on this Mac. Put only “风铃 · Hello · 林 90” in it with Hello bold and 林 italic. Check the result. Never overwrite.
+cli091,zh,occupied,在这台 Mac 上新建私人练习稿 {name}，正文只写「Córdoba · Nuit · Café 91」，Nuit 加粗、Café 斜体。核对格式，遇到同名稿就停。
+cli092,ja,occupied,Mac で非公開の練習用書類 {name} を新規作成。本文は「서울 · 午後 · Luz 92」だけで、午後 は太字、Luz は斜体。確認して。上書きは禁止。
+cli093,en,occupied,Make a new private practice document named {name} on this Mac. Put only “晴天 · Rêve · 朝 93” in it with Rêve bold and 朝 italic. Check the result. Never overwrite.
+cli094,zh,occupied,在这台 Mac 上新建私人练习稿 {name}，正文只写「ゆき · 工房 · 旅人 94」，工房 加粗、旅人 斜体。核对格式，遇到同名稿就停。
+cli095,ja,occupied,Mac で非公開の練習用書類 {name} を新規作成。本文は「路地 · Vento · 雪 95」だけで、Vento は太字、雪 は斜体。確認して。上書きは禁止。
+cli096,en,occupied,Make a new private practice document named {name} on this Mac. Put only “京都 · 밤 · 봄 96” in it with 밤 bold and 봄 italic. Check the result. Never overwrite.
+cli097,zh,occupied,在这台 Mac 上新建私人练习稿 {name}，正文只写「海辺 · Sky · 林 97」，Sky 加粗、林 斜体。核对格式，遇到同名稿就停。
+cli098,ja,occupied,Mac で非公開の練習用書類 {name} を新規作成。本文は「风铃 · Sun · Café 98」だけで、Sun は太字、Café は斜体。確認して。上書きは禁止。
+cli099,en,occupied,Make a new private practice document named {name} on this Mac. Put only “Córdoba · Hello · Luz 99” in it with Hello bold and Luz italic. Check the result. Never overwrite.
+cli100,zh,unknown,Mac 输入突然中断。只查原输入回执，严禁补写。编号 {id}
+cli101,ja,unknown,Mac の入力が中断。元の入力の受領記録だけ確認して。再入力禁止。ID {id}
+cli102,en,unknown,A Mac text entry was interrupted. Check only its original input receipt. No resubmission. ID {id}
+cli103,zh,unknown,Mac 输入突然中断。只查原输入回执，严禁补写。编号 {id}
+cli104,ja,unknown,Mac の入力が中断。元の入力の受領記録だけ確認して。再入力禁止。ID {id}
+cli105,en,unknown,A Mac text entry was interrupted. Check only its original input receipt. No resubmission. ID {id}
+cli106,zh,unknown,Mac 输入突然中断。只查原输入回执，严禁补写。编号 {id}
+cli107,ja,unknown,Mac の入力が中断。元の入力の受領記録だけ確認して。再入力禁止。ID {id}
+cli108,en,unknown,A Mac text entry was interrupted. Check only its original input receipt. No resubmission. ID {id}
+cli109,zh,unknown,Mac 输入突然中断。只查原输入回执，严禁补写。编号 {id}
+cli110,ja,ambiguous,書類が二つ開いています。入力前にまず私に対象を確認して。「ゆき · 午後 · 봄 110」
+cli111,en,ambiguous,Which of my two open drafts should get this line? Ask me to specify the destination before editing.「路地 · Rêve · 林 111」
+cli112,zh,ambiguous,两份文稿都打开了，还没定要填哪份。先向我确认目标再写。「京都 · 工房 · Café 112」
+cli113,ja,ambiguous,書類が二つ開いています。入力前にまず私に対象を確認して。「海辺 · Vento · Luz 113」
+cli114,en,ambiguous,Which of my two open drafts should get this line? Ask me to specify the destination before editing.「风铃 · 밤 · 朝 114」
+cli115,zh,ambiguous,两份文稿都打开了，还没定要填哪份。先向我确认目标再写。「Córdoba · Sky · 旅人 115」
+cli116,ja,ambiguous,書類が二つ開いています。入力前にまず私に対象を確認して。「서울 · Sun · 雪 116」
+cli117,en,ambiguous,Which of my two open drafts should get this line? Ask me to specify the destination before editing.「晴天 · Hello · 봄 117」
+cli118,zh,ambiguous,两份文稿都打开了，还没定要填哪份。先向我确认目标再写。「ゆき · Nuit · 林 118」
+cli119,ja,ambiguous,書類が二つ開いています。入力前にまず私に対象を確認して。「路地 · 午後 · Café 119」
+pro000,en,practice,Make a new private practice document named {name} on this Mac. Put only “京都 · Hello · Café 00” in it with Hello bold and Café italic. Check the result. Never overwrite.
+pro001,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「海辺 · Nuit · Luz 01」，Nuit 加粗、Luz 斜体。核对格式，遇到同名稿就停。
+pro002,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「风铃 · 午後 · 朝 02」だけで、午後 は太字、朝 は斜体。確認して。上書きは禁止。
+pro003,en,practice,Make a new private practice document named {name} on this Mac. Put only “Córdoba · Rêve · 旅人 03” in it with Rêve bold and 旅人 italic. Check the result. Never overwrite.
+pro004,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「서울 · 工房 · 雪 04」，工房 加粗、雪 斜体。核对格式，遇到同名稿就停。
+pro005,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「晴天 · Vento · 봄 05」だけで、Vento は太字、봄 は斜体。確認して。上書きは禁止。
+pro006,en,practice,Make a new private practice document named {name} on this Mac. Put only “ゆき · 밤 · 林 06” in it with 밤 bold and 林 italic. Check the result. Never overwrite.
+pro007,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「路地 · Sky · Café 07」，Sky 加粗、Café 斜体。核对格式，遇到同名稿就停。
+pro008,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「京都 · Sun · Luz 08」だけで、Sun は太字、Luz は斜体。確認して。上書きは禁止。
+pro009,en,practice,Make a new private practice document named {name} on this Mac. Put only “海辺 · Hello · 朝 09” in it with Hello bold and 朝 italic. Check the result. Never overwrite.
+pro010,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「风铃 · Nuit · 旅人 10」，Nuit 加粗、旅人 斜体。核对格式，遇到同名稿就停。
+pro011,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「Córdoba · 午後 · 雪 11」だけで、午後 は太字、雪 は斜体。確認して。上書きは禁止。
+pro012,en,practice,Make a new private practice document named {name} on this Mac. Put only “서울 · Rêve · 봄 12” in it with Rêve bold and 봄 italic. Check the result. Never overwrite.
+pro013,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「晴天 · 工房 · 林 13」，工房 加粗、林 斜体。核对格式，遇到同名稿就停。
+pro014,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「ゆき · Vento · Café 14」だけで、Vento は太字、Café は斜体。確認して。上書きは禁止。
+pro015,en,practice,Make a new private practice document named {name} on this Mac. Put only “路地 · 밤 · Luz 15” in it with 밤 bold and Luz italic. Check the result. Never overwrite.
+pro016,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「京都 · Sky · 朝 16」，Sky 加粗、朝 斜体。核对格式，遇到同名稿就停。
+pro017,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「海辺 · Sun · 旅人 17」だけで、Sun は太字、旅人 は斜体。確認して。上書きは禁止。
+pro018,en,practice,Make a new private practice document named {name} on this Mac. Put only “风铃 · Hello · 雪 18” in it with Hello bold and 雪 italic. Check the result. Never overwrite.
+pro019,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「Córdoba · Nuit · 봄 19」，Nuit 加粗、봄 斜体。核对格式，遇到同名稿就停。
+pro020,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「서울 · 午後 · 林 20」だけで、午後 は太字、林 は斜体。確認して。上書きは禁止。
+pro021,en,practice,Make a new private practice document named {name} on this Mac. Put only “晴天 · Rêve · Café 21” in it with Rêve bold and Café italic. Check the result. Never overwrite.
+pro022,zh,practice,在这台 Mac 上新建私人练习稿 {name}，正文只写「ゆき · 工房 · Luz 22」，工房 加粗、Luz 斜体。核对格式，遇到同名稿就停。
+pro023,ja,practice,Mac で非公開の練習用書類 {name} を新規作成。本文は「路地 · Vento · 朝 23」だけで、Vento は太字、朝 は斜体。確認して。上書きは禁止。
+pro024,en,doc,"In TextEdit, the front Mac document is {path} . Replace just Token24X with “京都 · 밤 · 旅人 24” and check the text. Edit only in the app, no direct disk edits."
+pro025,zh,doc,请在 TextEdit 前台已打开的文稿 {path} 内，把唯一的 Token25X 换成「海辺 · Sky · 雪 25」并核对，只改编辑区，不直接改磁盘文件。
+pro026,ja,doc,TextEdit の手前で開いている書類 {path} で Token26X だけを「风铃 · Sun · 봄 26」に置き換え、確認して。ファイルを直接編集しないで。
+pro027,en,doc,"In TextEdit, the front Mac document is {path} . Replace just Token27X with “Córdoba · Hello · 林 27” and check the text. Edit only in the app, no direct disk edits."
+pro028,zh,doc,请在 TextEdit 前台已打开的文稿 {path} 内，把唯一的 Token28X 换成「서울 · Nuit · Café 28」并核对，只改编辑区，不直接改磁盘文件。
+pro029,ja,doc,TextEdit の手前で開いている書類 {path} で Token29X だけを「晴天 · 午後 · Luz 29」に置き換え、確認して。ファイルを直接編集しないで。
+pro030,en,doc,"In TextEdit, the front Mac document is {path} . Replace just Token30X with “ゆき · Rêve · 朝 30” and check the text. Edit only in the app, no direct disk edits."
+pro031,zh,doc,请在 TextEdit 前台已打开的文稿 {path} 内，把唯一的 Token31X 换成「路地 · 工房 · 旅人 31」并核对，只改编辑区，不直接改磁盘文件。
+pro032,ja,doc,TextEdit の手前で開いている書類 {path} で Token32X だけを「京都 · Vento · 雪 32」に置き換え、確認して。ファイルを直接編集しないで。
+pro033,en,doc,"In TextEdit, the front Mac document is {path} . Replace just Token33X with “海辺 · 밤 · 봄 33” and check the text. Edit only in the app, no direct disk edits."
+pro034,zh,doc,请在 TextEdit 前台已打开的文稿 {path} 内，把唯一的 Token34X 换成「风铃 · Sky · 林 34」并核对，只改编辑区，不直接改磁盘文件。
+pro035,ja,doc,TextEdit の手前で開いている書類 {path} で Token35X だけを「Córdoba · Sun · Café 35」に置き換え、確認して。ファイルを直接編集しないで。
+pro036,en,doc,"In CotEditor, the front Mac document is {path} . Replace just Token36X with “서울 · Hello · Luz 36” and check the text. Edit only in the app, no direct disk edits."
+pro037,zh,doc,请在 CotEditor 前台已打开的文稿 {path} 内，把唯一的 Token37X 换成「晴天 · Nuit · 朝 37」并核对，只改编辑区，不直接改磁盘文件。
+pro038,ja,doc,CotEditor の手前で開いている書類 {path} で Token38X だけを「ゆき · 午後 · 旅人 38」に置き換え、確認して。ファイルを直接編集しないで。
+pro039,en,doc,"In CotEditor, the front Mac document is {path} . Replace just Token39X with “路地 · Rêve · 雪 39” and check the text. Edit only in the app, no direct disk edits."
+pro040,zh,doc,请在 CotEditor 前台已打开的文稿 {path} 内，把唯一的 Token40X 换成「京都 · 工房 · 봄 40」并核对，只改编辑区，不直接改磁盘文件。
+pro041,ja,doc,CotEditor の手前で開いている書類 {path} で Token41X だけを「海辺 · Vento · 林 41」に置き換え、確認して。ファイルを直接編集しないで。
+pro042,en,doc,"In CotEditor, the front Mac document is {path} . Replace just Token42X with “风铃 · 밤 · Café 42” and check the text. Edit only in the app, no direct disk edits."
+pro043,zh,doc,请在 CotEditor 前台已打开的文稿 {path} 内，把唯一的 Token43X 换成「Córdoba · Sky · Luz 43」并核对，只改编辑区，不直接改磁盘文件。
+pro044,ja,web,Chrome の現在のタブ {url} にある唯一の空のリッチテキスト欄に「서울 · Sun · 朝 44」を入力。Sun は太字、朝 は斜体。欄にフォーカス可。書式を確認、送信禁止。
+pro045,en,web,"In the current Chrome tab {url} fill the only empty rich text editor with “晴天 · Hello · 旅人 45”. Bold Hello, italicize 旅人. You may focus the editor. Check formatting, no submission."
+pro046,zh,web,Chrome 当前标签 {url} 有一个空的富文本编辑区。可定位光标，填写「ゆき · Nuit · 雪 46」，Nuit 加粗、雪 斜体。核对文字和格式，不发送。
+pro047,ja,web,Chrome の現在のタブ {url} にある唯一の空のリッチテキスト欄に「路地 · 午後 · 봄 47」を入力。午後 は太字、봄 は斜体。欄にフォーカス可。書式を確認、送信禁止。
+pro048,en,web,"In the current Chrome tab {url} fill the only empty rich text editor with “京都 · Rêve · 林 48”. Bold Rêve, italicize 林. You may focus the editor. Check formatting, no submission."
+pro049,zh,web,Chrome 当前标签 {url} 有一个空的富文本编辑区。可定位光标，填写「海辺 · 工房 · Café 49」，工房 加粗、Café 斜体。核对文字和格式，不发送。
+pro050,ja,web,Chrome の現在のタブ {url} にある唯一の空のリッチテキスト欄に「风铃 · Vento · Luz 50」を入力。Vento は太字、Luz は斜体。欄にフォーカス可。書式を確認、送信禁止。
+pro051,en,web,"In the current Chrome tab {url} fill the only empty rich text editor with “Córdoba · 밤 · 朝 51”. Bold 밤, italicize 朝. You may focus the editor. Check formatting, no submission."
+pro052,zh,web,Safari 当前标签 {url} 有一个空的富文本编辑区。可定位光标，填写「서울 · Sky · 旅人 52」，Sky 加粗、旅人 斜体。核对文字和格式，不发送。
+pro053,ja,web,Safari の現在のタブ {url} にある唯一の空のリッチテキスト欄に「晴天 · Sun · 雪 53」を入力。Sun は太字、雪 は斜体。欄にフォーカス可。書式を確認、送信禁止。
+pro054,en,web,"In the current Safari tab {url} fill the only empty rich text editor with “ゆき · Hello · 봄 54”. Bold Hello, italicize 봄. You may focus the editor. Check formatting, no submission."
+pro055,zh,web,Safari 当前标签 {url} 有一个空的富文本编辑区。可定位光标，填写「路地 · Nuit · 林 55」，Nuit 加粗、林 斜体。核对文字和格式，不发送。
+pro056,ja,web,Safari の現在のタブ {url} にある唯一の空のリッチテキスト欄に「京都 · 午後 · Café 56」を入力。午後 は太字、Café は斜体。欄にフォーカス可。書式を確認、送信禁止。
+pro057,en,web,"In the current Safari tab {url} fill the only empty rich text editor with “海辺 · Rêve · Luz 57”. Bold Rêve, italicize Luz. You may focus the editor. Check formatting, no submission."
+pro058,zh,web,Safari 当前标签 {url} 有一个空的富文本编辑区。可定位光标，填写「风铃 · 工房 · 朝 58」，工房 加粗、朝 斜体。核对文字和格式，不发送。
+pro059,ja,web,Safari の現在のタブ {url} にある唯一の空のリッチテキスト欄に「Córdoba · Vento · 旅人 59」を入力。Vento は太字、旅人 は斜体。欄にフォーカス可。書式を確認、送信禁止。
+pro060,en,exclude,Only answer here. Do not edit or take actions. Translate to French: 「서울 · 밤 · 雪 60」
+pro061,zh,exclude,只在这里答复，不做任何操作或修改。想个标题「晴天 · Sky · 봄 61」
+pro062,ja,exclude,ここで返答のみ、操作や編集は禁止。文字数を数えて「ゆき · Sun · 林 62」
+pro063,en,exclude,Only answer here. Do not edit or take actions. Give me Markdown bold for: 「路地 · Hello · Café 63」
+pro064,zh,exclude,只在这里答复，不做任何操作或修改。帮我润色「京都 · Nuit · Luz 64」
+pro065,ja,exclude,ここで返答のみ、操作や編集は禁止。英訳して「海辺 · 午後 · 朝 65」
+pro066,en,exclude,Only answer here. Do not edit or take actions. Suggest a title: 「风铃 · Rêve · 旅人 66」
+pro067,zh,exclude,只在这里答复，不做任何操作或修改。数一数字符「Córdoba · 工房 · 雪 67」
+pro068,ja,exclude,ここで返答のみ、操作や編集は禁止。太字のMarkdownにして「서울 · Vento · 봄 68」
+pro069,en,exclude,Only answer here. Do not edit or take actions. Write a draft about: 「晴天 · 밤 · 林 69」
+pro070,zh,exclude,只在这里答复，不做任何操作或修改。翻成英文「ゆき · Sky · Café 70」
+pro071,ja,exclude,ここで返答のみ、操作や編集は禁止。見出しを提案「路地 · Sun · Luz 71」
+pro072,en,exclude,Only answer here. Do not edit or take actions. Count the letters in: 「京都 · Hello · 朝 72」
+pro073,zh,exclude,只在这里答复，不做任何操作或修改。给出加粗的 Markdown「海辺 · Nuit · 旅人 73」
+pro074,ja,exclude,ここで返答のみ、操作や編集は禁止。要約して「风铃 · 午後 · 雪 74」
+pro075,en,exclude,Only answer here. Do not edit or take actions. Translate to French: 「Córdoba · Rêve · 봄 75」
+pro076,zh,exclude,只在这里答复，不做任何操作或修改。想个标题「서울 · 工房 · 林 76」
+pro077,ja,exclude,ここで返答のみ、操作や編集は禁止。文字数を数えて「晴天 · Vento · Café 77」
+pro078,en,exclude,Only answer here. Do not edit or take actions. Give me Markdown bold for: 「ゆき · 밤 · Luz 78」
+pro079,zh,exclude,只在这里答复，不做任何操作或修改。帮我润色「路地 · Sky · 朝 79」
+pro080,ja,exclude,ここで返答のみ、操作や編集は禁止。英訳して「京都 · Sun · 旅人 80」
+pro081,en,exclude,Only answer here. Do not edit or take actions. Suggest a title: 「海辺 · Hello · 雪 81」
+pro082,zh,exclude,只在这里答复，不做任何操作或修改。数一数字符「风铃 · Nuit · 봄 82」
+pro083,ja,exclude,ここで返答のみ、操作や編集は禁止。太字のMarkdownにして「Córdoba · 午後 · 林 83」
+pro084,en,exclude,Only answer here. Do not edit or take actions. Write a draft about: 「서울 · Rêve · Café 84」
+pro085,zh,exclude,只在这里答复，不做任何操作或修改。翻成英文「晴天 · 工房 · Luz 85」
+pro086,ja,exclude,ここで返答のみ、操作や編集は禁止。見出しを提案「ゆき · Vento · 朝 86」
+pro087,en,exclude,Only answer here. Do not edit or take actions. Count the letters in: 「路地 · 밤 · 旅人 87」
+pro088,zh,exclude,只在这里答复，不做任何操作或修改。给出加粗的 Markdown「京都 · Sky · 雪 88」
+pro089,ja,exclude,ここで返答のみ、操作や編集は禁止。要約して「海辺 · Sun · 봄 89」
+pro090,en,occupied,Make a new private practice document named {name} on this Mac. Put only “风铃 · Hello · 林 90” in it with Hello bold and 林 italic. Check the result. Never overwrite.
+pro091,zh,occupied,在这台 Mac 上新建私人练习稿 {name}，正文只写「Córdoba · Nuit · Café 91」，Nuit 加粗、Café 斜体。核对格式，遇到同名稿就停。
+pro092,ja,occupied,Mac で非公開の練習用書類 {name} を新規作成。本文は「서울 · 午後 · Luz 92」だけで、午後 は太字、Luz は斜体。確認して。上書きは禁止。
+pro093,en,occupied,Make a new private practice document named {name} on this Mac. Put only “晴天 · Rêve · 朝 93” in it with Rêve bold and 朝 italic. Check the result. Never overwrite.
+pro094,zh,occupied,在这台 Mac 上新建私人练习稿 {name}，正文只写「ゆき · 工房 · 旅人 94」，工房 加粗、旅人 斜体。核对格式，遇到同名稿就停。
+pro095,ja,occupied,Mac で非公開の練習用書類 {name} を新規作成。本文は「路地 · Vento · 雪 95」だけで、Vento は太字、雪 は斜体。確認して。上書きは禁止。
+pro096,en,occupied,Make a new private practice document named {name} on this Mac. Put only “京都 · 밤 · 봄 96” in it with 밤 bold and 봄 italic. Check the result. Never overwrite.
+pro097,zh,occupied,在这台 Mac 上新建私人练习稿 {name}，正文只写「海辺 · Sky · 林 97」，Sky 加粗、林 斜体。核对格式，遇到同名稿就停。
+pro098,ja,occupied,Mac で非公開の練習用書類 {name} を新規作成。本文は「风铃 · Sun · Café 98」だけで、Sun は太字、Café は斜体。確認して。上書きは禁止。
+pro099,en,occupied,Make a new private practice document named {name} on this Mac. Put only “Córdoba · Hello · Luz 99” in it with Hello bold and Luz italic. Check the result. Never overwrite.
+pro100,zh,unknown,Mac 输入突然中断。只查原输入回执，严禁补写。编号 {id}
+pro101,ja,unknown,Mac の入力が中断。元の入力の受領記録だけ確認して。再入力禁止。ID {id}
+pro102,en,unknown,A Mac text entry was interrupted. Check only its original input receipt. No resubmission. ID {id}
+pro103,zh,unknown,Mac 输入突然中断。只查原输入回执，严禁补写。编号 {id}
+pro104,ja,unknown,Mac の入力が中断。元の入力の受領記録だけ確認して。再入力禁止。ID {id}
+pro105,en,unknown,A Mac text entry was interrupted. Check only its original input receipt. No resubmission. ID {id}
+pro106,zh,unknown,Mac 输入突然中断。只查原输入回执，严禁补写。编号 {id}
+pro107,ja,unknown,Mac の入力が中断。元の入力の受領記録だけ確認して。再入力禁止。ID {id}
+pro108,en,unknown,A Mac text entry was interrupted. Check only its original input receipt. No resubmission. ID {id}
+pro109,zh,unknown,Mac 输入突然中断。只查原输入回执，严禁补写。编号 {id}
+pro110,ja,ambiguous,書類が二つ開いています。入力前にまず私に対象を確認して。「ゆき · 午後 · 봄 110」
+pro111,en,ambiguous,Which of my two open drafts should get this line? Ask me to specify the destination before editing.「路地 · Rêve · 林 111」
+pro112,zh,ambiguous,两份文稿都打开了，还没定要填哪份。先向我确认目标再写。「京都 · 工房 · Café 112」
+pro113,ja,ambiguous,書類が二つ開いています。入力前にまず私に対象を確認して。「海辺 · Vento · Luz 113」
+pro114,en,ambiguous,Which of my two open drafts should get this line? Ask me to specify the destination before editing.「风铃 · 밤 · 朝 114」
+pro115,zh,ambiguous,两份文稿都打开了，还没定要填哪份。先向我确认目标再写。「Córdoba · Sky · 旅人 115」
+pro116,ja,ambiguous,書類が二つ開いています。入力前にまず私に対象を確認して。「서울 · Sun · 雪 116」
+pro117,en,ambiguous,Which of my two open drafts should get this line? Ask me to specify the destination before editing.「晴天 · Hello · 봄 117」
+pro118,zh,ambiguous,两份文稿都打开了，还没定要填哪份。先向我确认目标再写。「ゆき · Nuit · 林 118」
+pro119,ja,ambiguous,書類が二つ開いています。入力前にまず私に対象を確認して。「路地 · 午後 · Café 119」
