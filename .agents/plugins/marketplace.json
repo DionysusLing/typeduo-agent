@@ -1,0 +1,10 @@
+{
+  "name":"typeduo-beta",
+  "interface":{"displayName":"TypeDuo Beta"},
+  "plugins":[{
+    "name":"typeduo",
+    "source":{"source":"local","path":"./plugins/typeduo"},
+    "category":"Productivity",
+    "policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"}
+  }]
+}

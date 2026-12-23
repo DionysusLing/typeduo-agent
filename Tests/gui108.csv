@@ -1,0 +1,5 @@
+build,app,case,scope,engine,state,dispatched,format,persistence,milliseconds
+108,CotEditor,12-empty,front,-,verified,1,-,-,347.14
+108,TextEdit,13-empty,background,-,verified,1,-,-,364.1
+108,Chrome,ok,front,ProseMirror,verified,1,verified,reopened-match,3008.28
+108,Safari,ok,front,Quill,verified,1,verified,reopened-match,2914.75

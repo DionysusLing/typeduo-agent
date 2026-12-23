@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "typeduo": {
+      "command":"/bin/sh",
+      "args":["-c","exec \"$HOME/Applications/TypeDuo Agent Beta.app/Contents/MacOS/TypeDuoBeta\" --mcp"]
+    }
+  }
+}

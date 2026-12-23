@@ -1,0 +1,16 @@
+{
+  "name":"typeduo",
+  "version":"1.0.0-beta.1",
+  "description":"Enter and verify non-sensitive text in open macOS documents and web editors. Requires TypeDuo Agent Beta for Mac.",
+  "author":{"name":"TypeDuo"},
+  "license":"Apache-2.0",
+  "skills":"./skills/",
+  "mcpServers":"./.mcp.json",
+  "interface":{
+    "displayName":"TypeDuo Agent Beta",
+    "shortDescription":"Fill and verify macOS documents and rich text",
+    "longDescription":"Input for TextEdit, CotEditor, Chrome and Safari. No clipboard or automatic sending. Install the signed Mac helper before enabling.",
+    "category":"Productivity",
+    "capabilities":["Write","Read"]
+  }
+}

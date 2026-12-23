@@ -1,0 +1,6 @@
+{
+  "name": "typeduo-beta",
+  "owner": {"name": "TypeDuo"},
+  "description": "Verified text input for trusted macOS editors.",
+  "plugins": [{"name":"typeduo","source":"./plugins/typeduo","description":"Enter and verify authorized text on macOS."}]
+}

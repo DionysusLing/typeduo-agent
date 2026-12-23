@@ -1,0 +1,10 @@
+out/
+node_modules/
+__pycache__/
+.DS_Store
+*.log
+*.app/
+*.key
+*.p12
+.env*
+
