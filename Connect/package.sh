@@ -3,7 +3,7 @@
 set -euo pipefail
 : "${SIGN_ID:?Set the SHA-1 of the signing identity}"
 [[ "$SIGN_ID" =~ ^[A-Fa-f0-9]{40}$ ]]
-build=${BUILD_NUMBER:-113}
+build=${BUILD_NUMBER:-114}
 [[ "$build" =~ ^[1-9][0-9]{0,7}$ ]]
 mode=$1
 case "$mode" in
@@ -38,7 +38,7 @@ cat > "$app/Contents/Info.plist" <<PLIST
 <key>CFBundleVersion</key><string>$build</string>
 <key>CFBundleShortVersionString</key><string>1.1.$build</string>
 <key>AgentVersion</key><string>1.1.$build</string>
-<key>PluginVersion</key><string>1.1.109</string>
+<key>PluginVersion</key><string>1.1.114</string>
 <key>LSMinimumSystemVersion</key><string>14.0</string>
 <key>LSUIElement</key><true/>
 <key>NSScreenCaptureUsageDescription</key><string>仅在远程输入时核对指定屏幕共享窗口，不保存画面。</string>

@@ -74,12 +74,13 @@ def web(c,app,engine,mode,bg=False):
     time.sleep(.65)
     saved=data(tag)
     assert state==observe()
-    if mode in ('filled','conflict','unknown','double'):
-        assert r['state']=='refused' and saved['writes']==0
+    if mode in ('filled','conflict','unknown','double','unarmed'):
+        assert r['state']=='refused' and r['dispatched']=='0' and saved['writes']==0
+        if mode=='unarmed':assert r['reason']=='atomicEditorRequired'
         return
     assert r['state']==r['format']=='verified' and int(r['paragraphs'])==1+body.count('\n')
     assert r['detected']==('quill-ui' if engine=='q' else 'prosemirror-ui')
-    assert saved['reads']==(1 if bg else 2) and saved['writes']>0
+    assert saved['reads']==(1 if bg else 2) and saved['writes']==saved['changes']==1 and r['commit']=='atomic-port'
     assert r.get('persistence')==(None if bg else 'reopened-match' if mode=='ok' else 'unconfirmed')
     model=saved['model']
     if mode=='drop':assert model is None

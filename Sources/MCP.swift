@@ -24,7 +24,7 @@ enum MCP {
             add("anchor","Unique exact text for before, after or replace.")
             add("url","Exact trusted open HTTPS URL without query or credentials. HTTP loopback for tests only.")
             add("field","Unique label or ID. Omit only for a unique formatted editor.")
-            add("style","Web rich text only. Auto-detect Quill or ProseMirror. mixed requires at least one marked span.",["bold","italic","mixed"])
+            add("style","Rich text requires a prepared TypeDuo 2 page port for Quill or ProseMirror. Never fall back to plain input. mixed requires at least one marked span.",["bold","italic","mixed"])
             add("bold","Unique single-paragraph bold span in mixed text.")
             add("italic","Unique non-overlapping italic span in mixed text.")
             add("verifySave","Only if authorized to reopen the same safe draft URL in front. No cloud proof.",["reopen"])

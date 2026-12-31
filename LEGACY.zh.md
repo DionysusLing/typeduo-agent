@@ -50,7 +50,7 @@ CODEX_HOME="$test_home" codex plugin add typeduo@typeduo-beta --json
 
 - 已打开的本机 TextEdit 或 CotEditor 传 app、绝对 path、action 和 text。空白用 empty，追加用 end，before、after、replace 还要有唯一 anchor。仅限用户目录内支持的文稿，排除隐藏路径、符号链接和多重硬链接。TextEdit 的 RTF 仅做统一格式的单处替换。核对的是编辑区，未承诺保存到磁盘。
 - Chrome 或 Safari 使用当前标签的完整可信 HTTPS 地址、compose、唯一 field 和 text。拒绝凭据、查询串和片段。HTTP 仅留给 127.0.0.1 测试。允许定位光标且仅有一个空富文本编辑器时可省略 field，指定 style 为 bold、italic 或 mixed，后者用 bold 和 italic 指定互不重叠、各自唯一的原文片段。只识别可验证的 Quill 和 ProseMirror。富文本最多 8192 个 UTF-16 单元和 64 段，Chrome 的 ProseMirror 仅单段，Quill 多段中间需恰好一空行。无法核验即停。
-- 仅明确要求后台时传 scope=background。目标必须本来就在后台。窗口条件、编辑器及系统版本会限制可用性。不保证最小化可用。格式写入会向目标应用发格式快捷键，网站自身可能自动保存。
+- 仅明确要求后台时传 scope=background。目标必须本来就在后台。窗口条件、编辑器及系统版本会限制可用性。不保证最小化可用。当前源码仅向已接入 TypeDuo 2 的网页一次投递正文和格式，未接入则拒绝。网站自身可能自动保存。
 - 仅用户明确允许在前台重开同一安全草稿网址核验时传 verifySave=reopen。state=verified 只代表已核对内容。富文本还需 format=verified 且段数一致。persistence=reopened-match 仅证明同浏览器重读一致。unconfirmed 表示保存没核实。
 - 遇到 refused 即停。遇到 unknown 只查原回执，绝不补写。可在首次调用前指定大写 UUID 作为 id，避免客户端故障丢失查询依据。不要更换应用、改文件或用粘贴补救。
 

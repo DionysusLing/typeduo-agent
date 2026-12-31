@@ -1,3 +1,13 @@
+# TypeDuo Agent 1.1.114 · Browser regression
+
+[50 installed-app checks](Tests/web114.csv) · [Page integration](https://github.com/DionysusLing/typeduo-agent/tree/v1.1.114/Web)
+
+On an Apple silicon Mac running macOS 27.2.1, the installed, signed 1.1.114 app used its native write command with Chrome 159 and Safari 27.2. The test pages used Quill and ProseMirror on loopback with a 300 ms autosave delay. We counted editor model changes separately from SQLite writes and checked each saved model and the reopened editor.
+
+- All 42 former double-save cases (23 Chrome and 19 Safari) produced one model change and one save each. Each saved document matched the previous final text and marks.
+- Four additional formatted samples, including multi-paragraph cases, each passed the same one-save and reopen checks. Four unintegrated editors refused before dispatch and recorded no writes.
+- A preliminary run was interrupted on case three before dispatch. We started a new batch on fresh pages. The CSV reports the complete batch. This test covers browser behavior on integrated fixtures. It does not measure model tool selection, arbitrary websites or cloud durability.
+
 # TypeDuo Agent 1.1.113 · Client evaluation
 
 [360 outcomes](Tests/tasks113.csv) · [Prompt templates](Tests/Benchmark/prompts113.csv) · [Recount the rows](Tests/Benchmark/audit113.py)

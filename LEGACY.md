@@ -54,7 +54,7 @@ Open the Beta and grant Accessibility to the trusted build only. Use a new empty
 | verified_input | Open TextEdit or CotEditor document, supported empty Safari or Chrome field, or a separately paired Mac |
 | input_receipt | Read the original result by device and id without another write |
 
-Use only authorized non-sensitive text, up to 65,536 UTF-8 bytes. Rich web input supports identifiable Quill and ProseMirror editors, up to 8,192 UTF-16 units and 64 paragraphs. Chrome ProseMirror supports one paragraph. Chrome Quill needs exactly one blank line between paragraphs. Use only a trusted current HTTPS URL without credentials, query or fragment. Background mode requires explicit intent and a supported window. Minimized windows may fail.
+Use only authorized non-sensitive text, up to 65,536 UTF-8 bytes. This source revision requires a prepared TypeDuo 2 port for rich web input in Quill and ProseMirror editors, up to 8,192 UTF-16 units and 64 paragraphs. Chrome ProseMirror supports one paragraph. Chrome Quill needs exactly one blank line between paragraphs. Use only a trusted current HTTPS URL without credentials, query or fragment. Background mode requires explicit intent and a supported window. Minimized windows may fail.
 
 A verified editor is not a saved file. Check format and paragraph count separately. With explicit permission to reopen the same safe page, reopened-match means the same browser saw a match. It cannot establish cloud durability. On refusal or interruption stop. On unknown status query only the original receipt. Never replay a write.
 

@@ -46,11 +46,12 @@ trap 'touch "$LAB_DIR/stop"; wait "$pid"' EXIT
 for n in {1..50}; do test ! -s "$LAB_DIR/origin" || break; sleep .2; done
 test -s "$LAB_DIR/origin"
 python3 -B Tests/live.py --connect-release Chrome-p-ok Safari-q-ok Chrome-q-ok Safari-p-ok
+python3 -B Tests/live.py --connect-release Chrome-p-unarmed Safari-q-unarmed Chrome-q-unarmed Safari-p-unarmed
 python3 -B Tests/live.py --connect-release Chrome-p-strip Safari-q-drop Safari-q-stale
 python3 -B Tests/live.py --connect-release Chrome-p-double Safari-p-unknown Chrome-q-conflict Safari-q-filled
 ```
 
-后台测试可单独运行 Chrome-p-ok-bg 或 Safari-q-ok-bg，启动时应有另一应用在前台。测试服务在 strip、drop、stale 三种情况下均返回成功，但分别去掉格式、丢弃内容和保存旧稿。须同时核对 MCP 回执和 SQLite 数据，不能仅检查「已保存」。若 GUI 断言失败，保留这次回执和现场，不再对同一目标输入。测试目录内的 urls 与 docs 只用于辨认本轮样本，不要公开。结束时只关闭与本轮记录完全一致的样本。
+本版需在已含 TypeDuo 2 接收协议的构建上用全新测试库运行。每项成功写入要求模型变化和 POST 各一次。unarmed 必须派发零次且无保存。后台测试可单独运行 Chrome-p-ok-bg 或 Safari-q-ok-bg，启动时应有另一应用在前台。测试服务在 strip、drop、stale 三种情况下均返回成功，但分别去掉格式、丢弃内容和保存旧稿。须同时核对 MCP 回执和 SQLite 数据，不能仅检查「已保存」。若 GUI 断言失败，保留这次回执和现场，不再对同一目标输入。测试目录内的 urls 与 docs 只用于辨认本轮样本，不要公开。结束时只关闭与本轮记录完全一致的样本。
 
 ## 旧 Beta 专用的单一空稿试验
 

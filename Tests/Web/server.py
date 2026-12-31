@@ -10,8 +10,8 @@ def new(tag,engine,mode):
     return (d/'origin').read_text()+'/doc/'+key
 def data(tag):
     with sqlite3.connect(db) as con:
-        row=con.execute('select engine,mode,doc,writes,reads from drafts where tag=?',(tag,)).fetchone()
-        return dict(engine=row[0],mode=row[1],model=json.loads(row[2]),writes=row[3],reads=row[4])
+        row=con.execute('select engine,mode,doc,writes,reads,changes from drafts where tag=?',(tag,)).fetchone()
+        return dict(engine=row[0],mode=row[1],model=json.loads(row[2]),writes=row[3],reads=row[4],changes=row[5])
 def run():
     src=Path(__file__).resolve().parent
     assets=Path(os.environ.get('LAB_ASSETS',src))
@@ -26,7 +26,7 @@ def run():
     </style><h1>手记</h1><output>已保存</output><div id="body"></div><div id="second"></div><input aria-label="栏目" value="保留"><script src="/editor.js"></script>''').encode()
     con=sqlite3.connect(db)
     con.execute("""create table if not exists drafts(tag text unique,k text primary key,engine text,mode text,
-                 doc text default 'null',writes integer default 0,reads integer default 0)""")
+                 doc text default 'null',writes integer default 0,reads integer default 0,changes integer default 0)""")
     class Handler(BaseHTTPRequestHandler):
         def log_message(self,*args):pass
         def send(self,t,b):
@@ -55,7 +55,8 @@ def run():
                         return list(map(strip,v)) if isinstance(v,list) else v
                     model=strip(model)
                 if mode=='stale':model=[{'insert':'旧稿\n'}]
-                con.execute('update drafts set doc=?,writes=writes+1 where k=?',(json.dumps(model),key));con.commit()
+                con.execute('update drafts set doc=?,writes=writes+1,changes=? where k=?',
+                            (json.dumps(model),int(self.headers.get('X-Changes','0')),key));con.commit()
                 return self.send('application/json',b'{}')
             if not m[2]:return self.send('text/html',page)
             con.execute('update drafts set reads=reads+1 where k=?',(key,));con.commit()

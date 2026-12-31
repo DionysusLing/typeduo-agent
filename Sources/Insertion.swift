@@ -1,6 +1,6 @@
 import Foundation
 
-enum Failure: String, Error { case target, source, permission, ambiguous, size, contents, selection, expired, host, timeout, file, interrupted, clipboard, oracle, cleanup, transport }
+enum Failure: String, Error { case atomicEditorRequired, target, source, permission, ambiguous, size, contents, selection, expired, host, timeout, file, interrupted, clipboard, oracle, cleanup, transport }
 func check(_ ok: Bool, _ why: Failure) throws { if !ok { throw why } }
 enum Position {
     case empty, end, before(String), after(String)

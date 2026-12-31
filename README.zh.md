@@ -1,10 +1,12 @@
 # TypeDuo Agent for Mac
 
-[下载 Mac 版](https://typeduo.app/releases/TypeDuo-Connect-113.dmg) · [English](README.md) · [日本語](https://typeduo.app/ja/) · [实测记录](BENCHMARKS.md) · [隐私](SECURITY.md)
+[下载 Mac 版](https://typeduo.app/releases/TypeDuo-Connect-114.dmg) · [English](README.md) · [日本語](https://typeduo.app/ja/) · [实测记录](BENCHMARKS.md) · [隐私](SECURITY.md)
 
 把目标文稿、原文和想要的格式告诉 AI。TypeDuo 先认准编辑区，再整段写入，最后回读核对。已有同名练习稿时会停下。输入中断时可以查原回执，避免重复写入。不会自动发送。
 
-1.1.113 支持 macOS 14 以上，包含 Apple 芯片和 Intel 两种架构。实机验收使用 Apple 芯片。安装镜像已经签名并通过 Apple 公证。独立项目，采用 Apache-2.0 许可。
+1.1.114 支持 macOS 14 以上，包含 Apple 芯片和 Intel 两种架构。实机验收使用 Apple 芯片。安装镜像已经签名并通过 Apple 公证。独立项目，采用 Apache-2.0 许可。
+
+升级提示：若已接入旧插件，先用旧版断开。退出程序后，若仍保留旧市场，单独移走并备份用户资源库 Application Support/TypeDuoConnect/Marketplace 目录。新版不会覆盖不同的旧市场。升级后再连接，不要移走练习稿和回执。
 
 ## 第一份练习稿
 
@@ -20,14 +22,14 @@
 
 在系统设置中为 TypeDuo Connect 开启辅助功能。这个权限能读写其他应用的界面，范围较广。先用新建的普通空白文稿，指定应用和已打开文稿的完整路径，或可信网页的准确网址。说明要写的原文、格式和核对要求。需要后台操作时请明确指出。
 
-- 支持文本编辑和 CotEditor 的文稿，以及 Chrome、Safari 的部分空输入框。富文本支持可识别的 Quill 和 ProseMirror。Chrome 的 ProseMirror 限单段，Quill 多段之间需要恰好一个空行。最小化或目标不明可能被拒绝。
+- 支持文本编辑和 CotEditor 的文稿，以及 Chrome、Safari 的部分空输入框。此源码版富文本仅支持已[接入 TypeDuo 2](Web/README.md) 并准备好接收框的 Quill 和 ProseMirror。正文和格式一次写入。未接入时会拒绝，不降级为纯文本。Chrome 的 ProseMirror 限单段，Quill 多段之间需要恰好一个空行。最小化或目标不明可能被拒绝。
 - 输入通过只代表编辑区回读一致。得到授权后可以在同一个浏览器重新打开可信文稿地址核对保存结果。即使重新打开一致，也无法证明云端持久保存。
 - 不使用剪贴板、不安装浏览器扩展、不自动发送。请勿输入密码、验证码、支付资料或私人消息。模型客户端可能留存提示词，本地练习稿含正文，回执含摘要和元数据。
 - 暂停、拒绝或有人接管时必须停手。状态未知时仅用原设备和原编号查 input_receipt，不能改用其他途径补写。
 
 ## 接入与维护
 
-程序安装本地插件 typeduo-input@typeduo-connect，内含三个工具和一个技能。插件版本 1.1.109 独立于 Mac 版本。客户端未登录、审批不可用或签名不兼容时可能无法完成任务。其他支持 MCPB 的客户端可先安装 Mac 应用，再导入[连接器](https://typeduo.app/releases/typeduo-agent.mcpb)。同一客户端仅选一种接入方式。
+程序安装本地插件 typeduo-input@typeduo-connect，内含三个工具和一个技能。插件版本 1.1.114 独立于 Mac 版本。客户端未登录、审批不可用或签名不兼容时可能无法完成任务。其他支持 MCPB 的客户端可先安装 Mac 应用，再导入[连接器](https://typeduo.app/releases/typeduo-agent.mcpb)。同一客户端仅选一种接入方式。
 
 不用时点击「暂停输入」。勾选客户端、点「断开所选」并确认，重启客户端。按需从客户端移除本地市场，在系统设置撤销权限，退出并移除应用。练习稿、回执和回退副本仍会保留。可选远程接收需要额外配对和权限，默认不会开启。
 

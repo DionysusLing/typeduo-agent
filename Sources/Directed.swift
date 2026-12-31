@@ -1,6 +1,6 @@
 import Cocoa
 
-// Bind one exact document or top-level web area. Only BrowserRich uses format shortcuts.
+// Bind one exact document or top-level web area.
 enum Directed {
     struct Target {
         let window:Element, field:Element, area:Element?
